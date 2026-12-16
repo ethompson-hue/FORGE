@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FORGE | Training Club</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#">
+    <span class="brand-mark">F</span>
+    FORGE<span class="brand-dot">.</span>
+  </a>
+
+  <nav class="main-nav">
+    <a class="active" href="#explorar">Entrenamientos</a>
+    <a href="#categorias">Categorías</a>
+    <a href="#favoritos">Mis favoritos</a>
+  </nav>
+
+  <div class="top-actions">
+    <span class="status-dot"></span>
+    <span>TRAINING CLUB</span>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="explorar">
+
+    <div class="hero-copy">
+      <p class="eyebrow">
+        <span></span> TU SIGUIENTE NIVEL EMPIEZA AQUÍ
+      </p>
+
+      <h1>ENTRENA<br><em>CON INTENCIÓN.</em></h1>
+
+      <p class="hero-text">
+        Encuentra sesiones para desarrollar fuerza, condición y rendimiento.
+        Elige tu objetivo y ponte a trabajar.
+      </p>
+
+      <a class="primary-btn" href="#categorias">
+        EXPLORAR ENTRENAMIENTOS <span>↗</span>
+      </a>
+    </div>
+
+    <div class="hero-photo">
+      <div class="hero-photo-overlay"></div>
+
+      <div class="hero-stamp">
+        MOVE<br>BETTER<br>
+        <b>GET<br>STRONGER</b>
+      </div>
+
+      <div class="hero-caption">
+        <span>01 / TRAINING LIBRARY</span>
+        <span>DISCIPLINA SOBRE MOTIVACIÓN.</span>
+      </div>
+    </div>
+
+    <div class="hero-index">
+      EST. 2026 <span>—</span> TRAIN HARD. RECOVER SMART.
+    </div>
+
+  </section>
+
+  <section class="section categories-section" id="categorias">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow dark">01 / EXPLORA POR OBJETIVO</p>
+        <h2>ENCUENTRA TU <em>ENFOQUE.</em></h2>
+      </div>
+
+      <p class="section-note">
+        Seis caminos. Un mismo objetivo:<br>
+        mejorar tu rendimiento.
+      </p>
+    </div>
+
+    <div class="category-grid" id="categoryGrid"></div>
+
+  </section>
+
+  <section class="section library-section" id="biblioteca">
+
+    <div class="section-heading library-heading">
+      <div>
+        <p class="eyebrow dark">02 / BIBLIOTECA DE SESIONES</p>
+        <h2>EL TRABAJO <em>EMPIEZA AQUÍ.</em></h2>
+      </div>
+
+      <span class="result-count" id="resultCount">
+        0 ENTRENAMIENTOS
+      </span>
+    </div>
+
+    <div class="filter-bar">
+
+      <label class="search-box">
+        <span>⌕</span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Buscar entrenamiento, ejercicio o equipo..."
+          aria-label="Buscar entrenamientos"
+        >
+        <kbd>⌘ K</kbd>
+      </label>
+
+      <select id="levelFilter">
+        <option value="">Todos los niveles</option>
+        <option>Principiante</option>
+        <option>Intermedio</option>
+        <option>Avanzado</option>
+      </select>
+
+      <select id="durationFilter">
+        <option value="">Cualquier duración</option>
+        <option value="20">Hasta 20 min</option>
+        <option value="40">Hasta 40 min</option>
+        <option value="60">Hasta 60 min</option>
+      </select>
+
+      <select id="equipmentFilter">
+        <option value="">Todo el equipo</option>
+        <option value="Sin equipo">Sin equipo</option>
+        <option value="Mancuernas">Mancuernas</option>
+        <option value="Barra">Barra</option>
+        <option value="Kettlebell">Kettlebell</option>
+        <option value="Caminadora">Caminadora</option>
+      </select>
+
+    </div>
+
+    <div class="active-filter-row">
+      <button class="text-btn" id="clearFilters">
+        LIMPIAR FILTROS ×
+      </button>
+
+      <span id="activeCategoryLabel">MOSTRANDO TODO</span>
+    </div>
+
+    <div class="workout-grid" id="workoutGrid"></div>
+
+    <div class="empty-state hidden" id="emptyState">
+      <span>◎</span>
+      <h3>NO ENCONTRAMOS ESA SESIÓN.</h3>
+      <p>Prueba con otra búsqueda o cambia los filtros.</p>
+      <button class="outline-btn" id="resetEmpty">
+        VER TODOS
+      </button>
+    </div>
+
+  </section>
+
+  <section class="favorites-strip section" id="favoritos">
+
+    <div>
+      <p class="eyebrow">03 / TU COLECCIÓN</p>
+      <h2>GUARDA LO QUE<br><em>TE HACE MEJOR.</em></h2>
+      <p>
+        Marca tus sesiones favoritas y tenlas a la mano
+        para tu próxima visita.
+      </p>
+    </div>
+
+    <div class="favorite-preview">
+      <span class="big-star">★</span>
+      <strong id="favoriteCount">0</strong>
+      <small>SESIONES GUARDADAS</small>
+      <button id="showFavorites" class="light-btn">
+        VER FAVORITOS ↗
+      </button>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <a class="brand" href="#">
+    <span class="brand-mark">F</span>
+    FORGE<span class="brand-dot">.</span>
+  </a>
+
+  <span>ENTRENA CON INTENCIÓN. · 2026</span>
+  <span>HECHO PARA MOVERTE.</span>
+</footer>
+
+<!-- VENTANA DE INFORMACIÓN DEL ENTRENAMIENTO -->
+
+<div class="modal-backdrop hidden" id="workoutModal"
+     role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+  <div class="workout-modal">
+
+    <button class="modal-close" id="closeModal">×</button>
+
+    <div class="modal-image" id="modalImage">
+      <span class="modal-tag" id="modalCategory"></span>
+    </div>
+
+    <div class="modal-content">
+
+      <div class="modal-meta" id="modalMeta"></div>
+
+      <h2 id="modalTitle"></h2>
+
+      <p id="modalDescription" class="modal-description"></p>
+
+      <div class="modal-actions">
+        <button class="primary-btn" id="startWorkout">
+          INICIAR SESIÓN <span>▶</span>
+        </button>
+
+        <button class="outline-btn" id="modalFavorite">
+          ☆ GUARDAR
+        </button>
+      </div>
+
+      <div class="exercise-heading">
+        <h3>ESTRUCTURA DEL ENTRENAMIENTO</h3>
+        <span id="exerciseSummary"></span>
+      </div>
+
+      <div id="exerciseList" class="exercise-list"></div>
+
+      <p class="modal-disclaimer">
+        Ajusta cargas y descansos a tu nivel. Prioriza la técnica
+        y detén la sesión si aparece dolor.
+      </p>
+
+    </div>
+  </div>
+</div>
+
+<!-- CRONÓMETRO -->
+
+<div class="player-backdrop hidden" id="playerModal"
+     role="dialog" aria-modal="true" aria-labelledby="playerTitle">
+
+  <div class="player-card">
+
+    <button class="modal-close" id="closePlayer">×</button>
+
+    <p class="eyebrow">SESSION MODE / FORGE</p>
+
+    <h2 id="playerTitle">TU SESIÓN</h2>
+
+    <div class="timer" id="timerDisplay">00:00</div>
+
+    <p class="timer-label">TIEMPO DE ENTRENAMIENTO</p>
+
+    <div class="timer-controls">
+      <button class="primary-btn" id="timerStart">INICIAR</button>
+      <button class="outline-btn" id="timerReset">REINICIAR</button>
+    </div>
+
+    <p class="player-hint">
+      Usa el cronómetro para controlar tu sesión.
+      Los tiempos de descanso y trabajo dependen de la rutina seleccionada.
+    </p>
+
+  </div>
+</div>
+
+<script src="script23.js"></script>
+
+</body>
+</html>
