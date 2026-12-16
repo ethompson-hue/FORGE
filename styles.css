@@ -823,3 +823,208 @@ footer>span { font-size: 9px; letter-spacing: 1.3px; }
   .modal-actions { flex-wrap: wrap; }
   .modal-actions>* { flex: 1; }
 }
+
+
+/* =====================================
+   FORGE 2.0 - RUTINAS COMPLETAS
+===================================== */
+
+.training-section {
+  margin-top: 25px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e1e2dc;
+}
+
+.training-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 18px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e5e5df;
+}
+
+.training-section-heading > span {
+  min-width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #d6f34b;
+  color: #171817;
+  font-family: Oswald, sans-serif;
+  font-size: 17px;
+}
+
+.training-section-heading h3 {
+  font-family: Oswald, sans-serif;
+  font-size: 19px;
+  margin: 0;
+}
+
+.training-section-heading p {
+  color: #858980;
+  font-size: 10px;
+  margin: 4px 0 0;
+}
+
+.training-section-heading b {
+  margin-left: auto;
+  font-size: 9px;
+  letter-spacing: .7px;
+  color: #829c21;
+  white-space: nowrap;
+}
+
+.exercise-detail {
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  gap: 15px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid #eeeeea;
+}
+
+.exercise-detail:last-child {
+  border-bottom: none;
+}
+
+.exercise-detail img {
+  width: 105px;
+  height: 95px;
+  object-fit: cover;
+  background: #e8e9e4;
+}
+
+.exercise-number {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #8ba51d;
+  font-weight: 800;
+}
+
+.exercise-detail-info h4 {
+  font-family: Oswald, sans-serif;
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.exercise-detail-info p {
+  font-size: 11px;
+  color: #444840;
+  margin: 0 0 5px;
+}
+
+.exercise-detail-info small {
+  display: block;
+  font-size: 9px;
+  color: #858980;
+  margin-bottom: 7px;
+}
+
+.exercise-video {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .6px;
+  color: #819c1c;
+  text-decoration: none;
+}
+
+.exercise-video:hover {
+  text-decoration: underline;
+}
+
+.training-tips {
+  background: #171917;
+  color: white;
+  padding: 20px;
+  margin-top: 25px;
+}
+
+.training-tips h3 {
+  font-family: Oswald, sans-serif;
+  font-size: 19px;
+  margin: 0 0 12px;
+  color: #d6f34b;
+}
+
+.training-tips p {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #c2c5bd;
+  margin: 7px 0;
+}
+
+.main-training {
+  border-left: 4px solid #d6f34b;
+}
+
+/* MEJORAS PARA LA VENTANA DE RUTINAS */
+
+.workout-modal {
+  width: min(1050px, 100%);
+}
+
+.modal-content {
+  overflow: auto;
+}
+
+.modal-description {
+  line-height: 1.8;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media(max-width: 560px) {
+
+  .training-section {
+    padding: 12px;
+    margin-top: 15px;
+  }
+
+  .training-section-heading {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .training-section-heading h3 {
+    font-size: 16px;
+  }
+
+  .training-section-heading p {
+    font-size: 9px;
+  }
+
+  .training-section-heading b {
+    font-size: 8px;
+  }
+
+  .exercise-detail {
+    grid-template-columns: 85px 1fr;
+    gap: 10px;
+  }
+
+  .exercise-detail img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .exercise-detail-info h4 {
+    font-size: 16px;
+  }
+
+  .exercise-detail-info p {
+    font-size: 10px;
+  }
+
+  .exercise-video {
+    font-size: 8px;
+  }
+
+  .training-tips {
+    padding: 15px;
+  }
+
+}
+
